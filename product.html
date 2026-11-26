@@ -39,8 +39,9 @@
 
 <main>
 
-<section class="page-head page-head--photo reveal in" style="background-image:url(assets/img/unit-render.jpg); background-size:cover; background-position:center">
+<section class="page-head page-head--photo reveal in" style="background-image:url(assets/img/branding/puls-plaza.jpg); background-size:cover; background-position:center">
   <div class="wrap">
+    <span class="eyebrow">Lewiatan Puls · powered by SmartNovo</span>
     <h1>A complete store, and the AI that runs it.</h1>
     <p class="lead">Two things ship together: a fully-fitted 21&nbsp;m² retail unit, and an AI that does everything a
        staffed store needs a team for. It sells, watches, orders and promotes, and when it needs hands, it calls
@@ -114,53 +115,85 @@
   </div>
 </section>
 
-<!-- CV — WHITE section -->
+<!-- CV — WHITE section · live monitoring -->
 <section class="section cv-wrap" id="cv">
   <div class="wrap">
-    <div class="tech-intro reveal" style="margin-bottom:var(--s6)">
+    <div class="tech-intro reveal" style="margin-bottom:var(--s5)">
       <div>
-        <h2 style="font-size:var(--fs-h1)">Reads movement, never faces.</h2>
+        <span class="eyebrow">Computer vision</span>
+        <h2 style="font-size:var(--fs-h1); margin-top:var(--s2)">Reads movement, never faces.</h2>
       </div>
       <p class="lead">138-point skeletal tracking and behaviour recognition, built in-house
-        over four years and running on commodity cameras at the edge.</p>
+        over four years and running on commodity cameras at the edge. This is the real monitoring view.</p>
     </div>
 
-    <div class="cv-block reveal">
-      <div class="cv-block__media">
-        <span class="cv-block__tag"><span class="dot"></span> Live · theft detection</span>
-        <video autoplay muted loop playsinline data-play-in-view poster="assets/img/poster-theft-detection.jpg" preload="metadata">
-          <source src="assets/video/stealing.mp4" type="video/mp4">
-        </video>
+    <!-- Real monitoring footage with live alert chips -->
+    <div class="vfeature reveal float-media" style="margin-bottom:var(--s5)">
+      <span class="vfeature__tag"><span class="dot"></span> SmartNovo · live monitoring</span>
+      <video autoplay muted loop playsinline data-play-in-view poster="assets/img/poster-detection-reel.jpg"
+             preload="metadata" data-mobile-src="assets/video/detection-reel-720.mp4">
+        <source src="assets/video/detection-reel.mp4" type="video/mp4">
+      </video>
+      <div class="alert-chip alert-chip--a">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 3 10 2-6h5"/></svg></span>
+        <span><b>Person down</b><span>CAM-02 · 98% · medical alert</span></span>
       </div>
-      <div>
-        <h2>Unpaid-item detection</h2>
-        <p class="lead">The moment the system registers an unpaid item, the customer gets an instant notification: the item,
-           the price, and a tap to pay. Security is alerted in parallel. Neutral by design, with no accusation, just the
-           record and a one-tap fix. If it is wrong, one tap disputes it and a person takes over.</p>
-        <ul>
-          <li>Trained on item-handling, not identities</li>
-          <li>Customer notification and operator alert in parallel</li>
-          <li>Reduces shrinkage where nothing watches the floor today</li>
-        </ul>
+      <div class="alert-chip alert-chip--b ok">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/><path d="M9.3 13.4l2 2 3.6-3.6"/></svg></span>
+        <span><b>Item taken correctly</b><span>Basket updated · no action</span></span>
       </div>
     </div>
 
-    <div class="cv-block cv-block--rev reveal">
-      <div class="cv-block__media">
-        <span class="cv-block__tag"><span class="dot"></span> Live · fall detection</span>
-        <video autoplay muted loop playsinline data-play-in-view poster="assets/img/poster-fall-detection.jpg" preload="metadata">
-          <source src="assets/video/medical-alert.mp4" type="video/mp4">
+    <!-- Digital twin / camera coverage -->
+    <div class="clip-duo reveal" style="margin-bottom:var(--s6)">
+      <div class="clip">
+        <video autoplay muted loop playsinline data-play-in-view poster="assets/img/poster-digital-twin.jpg" preload="metadata">
+          <source src="assets/video/digital-twin.mp4" type="video/mp4">
         </video>
+        <div class="cap"><b>A digital twin of the floor</b><span>Every camera, every aisle — tracked in 3D with no blind spots.</span></div>
       </div>
-      <div>
-        <h2>Fall detection</h2>
-        <p class="lead">The same skeletal model recognises a collapse and pushes an immediate medical alert. That is safety
-           cover in an unmanned store, and it is critical for hospital, campus and late-night sites.</p>
-        <ul>
-          <li>Person down, recognised from body pose alone</li>
-          <li>Instant medical alert to the operator</li>
-          <li>No facial identification at any point</li>
-        </ul>
+      <div class="clip">
+        <video autoplay muted loop playsinline data-play-in-view poster="assets/img/poster-twin-monitor.jpg" preload="metadata">
+          <source src="assets/video/twin-monitor.mp4" type="video/mp4">
+        </video>
+        <div class="cap"><b>From 3D model to live monitoring</b><span>The same model that maps the store watches it in real time.</span></div>
+      </div>
+    </div>
+
+    <!-- What the AI detects -->
+    <div class="reveal" style="max-width:40rem; margin-bottom:var(--s4)">
+      <h3 style="font-size:var(--fs-h3); color:var(--muted); font-weight:600">One model, many jobs. What it detects:</h3>
+    </div>
+    <div class="detect-grid reveal-stagger">
+      <div class="detect-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 3 10 2-6h5"/></svg></span>
+        <span class="k">Safety</span><h3>Person down &amp; faint</h3>
+        <p>Recognises a collapse or faint from body pose alone and raises a medical alert in seconds — no face ever stored.</p>
+      </div>
+      <div class="detect-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5-9 5-9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span>
+        <span class="k">Hazard</span><h3>Dropped &amp; abandoned items</h3>
+        <p>Spots a product left or dropped on the floor and flags it as a trip hazard for the operator to clear.</p>
+      </div>
+      <div class="detect-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/><path d="M10 12l4 4m0-4l-4 4"/></svg></span>
+        <span class="k">Security</span><h3>Unpaid items</h3>
+        <p>Registers an item leaving without payment and notifies the shopper and the operator in parallel — one tap to pay or dispute.</p>
+      </div>
+      <div class="detect-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <span class="k">Behaviour</span><h3>Loitering &amp; sitting</h3>
+        <p>Notices a person sitting or lingering unusually long and surfaces it for review, day or night.</p>
+      </div>
+      <div class="detect-card ok">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/><path d="M9.3 13.4l2 2 3.6-3.6"/></svg></span>
+        <span class="k">Normal</span><h3>Correct pick-up</h3>
+        <p>Confirms when a product is taken and basketed correctly, so honest shoppers are never interrupted.</p>
+      </div>
+      <div class="detect-card ok">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <span class="k">24/7</span><h3>Live store analysis</h3>
+        <p>Continuously classifies events across every camera and stays identity-free by architecture — built to GDPR and the EU AI Act.</p>
       </div>
     </div>
 
