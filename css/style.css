@@ -1170,3 +1170,18 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
   .ind-grid--five > :nth-child(n){ grid-column:auto; }
   .ind-grid--five > :last-child{ grid-column:1 / -1; } }
 @media (max-width:560px){ .ind-grid--five{ grid-template-columns:1fr; } }
+
+/* ---------- v20 · phone menu tap targets + detect cards icon-left ---------- */
+@media (max-width:900px){
+  /* links were inline: only the word was tappable and rows overlapped (27px apart, 53px tall) */
+  .nav-links a{ display:block; padding:13px 2px; line-height:1.4; touch-action:manipulation; }
+  .nav-links a:active{ color:var(--teal-dim); }
+  .burger{ width:48px; height:48px; margin-right:-6px; touch-action:manipulation; }
+}
+/* "What the system detects": icon on the left, text beside it */
+.detect-card{ display:grid; grid-template-columns:48px 1fr; column-gap:16px; align-content:start; padding:22px 24px; }
+.detect-card .ic{ grid-column:1; grid-row:1 / span 3; margin-bottom:0; align-self:start; }
+.detect-card .k,.detect-card h3,.detect-card p{ grid-column:2; }
+.detect-card h3{ margin:5px 0 5px; }
+/* touch screens can't hover, so the grey-until-hover logos would stay faded forever: show them in colour */
+@media (hover:none){ .trust-row img{ filter:none; opacity:1; } }
