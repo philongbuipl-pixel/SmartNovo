@@ -1160,3 +1160,13 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 .pq:hover .pq-src::after,.pq:focus-visible .pq-src::after{ transform:translate(3px,-3px); }
 @media (max-width:1100px){ .press-quotes{ grid-template-columns:repeat(2,1fr); } }
 @media (max-width:640px){ .press-quotes{ grid-template-columns:1fr; gap:10px; } .pq-text{ margin-top:18px; } }
+
+/* ---------- v19 · five-card industry grid (no empty slot) ---------- */
+.ind-grid--five{ grid-template-columns:repeat(6,1fr); }
+.ind-grid--five > :nth-child(-n+3){ grid-column:span 2; }
+.ind-grid--five > :nth-child(n+4){ grid-column:span 3; }
+@media (max-width:900px){
+  .ind-grid--five{ grid-template-columns:1fr 1fr; }
+  .ind-grid--five > :nth-child(n){ grid-column:auto; }
+  .ind-grid--five > :last-child{ grid-column:1 / -1; } }
+@media (max-width:560px){ .ind-grid--five{ grid-template-columns:1fr; } }
