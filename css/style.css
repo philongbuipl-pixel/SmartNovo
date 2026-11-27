@@ -993,35 +993,12 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 @media (max-width:980px){ .logo-wall{ grid-template-columns:repeat(3,1fr); } }
 @media (max-width:560px){ .logo-wall{ grid-template-columns:repeat(2,1fr); gap:10px; }
   .logo-wall .lw{ min-height:96px; padding:12px; } }
-.logo-wall .lw.lw--feat{ grid-column:span 1; border-color:rgba(0,212,170,.4); box-shadow:0 10px 30px -14px rgba(0,212,170,.35); }
 
 /* ---------- v14 · live detection feature, capability grid, brand gallery ---------- */
 /* Featured monitoring video */
 .vfeature{ position:relative; border-radius:16px; overflow:hidden; background:#06101f;
   border:1px solid var(--line); box-shadow:0 44px 90px -46px rgba(2,8,20,.65); }
 .vfeature video{ width:100%; display:block; }
-.vfeature__tag{ position:absolute; top:16px; left:16px; z-index:3; display:inline-flex; align-items:center; gap:8px;
-  font-size:.68rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
-  background:rgba(6,16,31,.72); color:#fff; padding:8px 13px; border-radius:100px;
-  -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
-.vfeature__tag .dot{ width:8px; height:8px; border-radius:50%; background:#ff4d52; animation:pulse 1.7s infinite; }
-/* AiFi-style floating alert chips over the footage */
-.alert-chip{ position:absolute; z-index:4; display:flex; gap:10px; align-items:center;
-  background:rgba(255,255,255,.97); color:var(--ink); border-radius:13px; padding:10px 14px 10px 11px;
-  box-shadow:0 16px 38px -14px rgba(2,8,20,.6); max-width:60%;
-  animation:chipfloat 5.5s var(--ease) infinite; }
-.alert-chip .ic{ width:32px; height:32px; border-radius:9px; display:grid; place-items:center; flex:none;
-  background:rgba(226,59,64,.12); color:#e23b40; }
-.alert-chip .ic svg{ width:18px; height:18px; }
-.alert-chip b{ display:block; font-size:.82rem; line-height:1.2; }
-.alert-chip span{ display:block; color:var(--muted); font-size:.7rem; margin-top:1px; }
-.alert-chip--a{ top:13%; right:5%; }
-.alert-chip--b{ bottom:15%; left:6%; animation-delay:1.8s; }
-.alert-chip.ok .ic{ background:rgba(0,212,170,.14); color:var(--teal-dim); }
-@keyframes chipfloat{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-8px); } }
-@media (max-width:640px){ .alert-chip{ font-size:.72rem; padding:8px 11px 8px 9px; max-width:72%; }
-  .alert-chip .ic{ width:26px; height:26px; } .alert-chip b{ font-size:.74rem; } }
-
 /* Capability / detection grid (AiFi-inspired) */
 .detect-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .detect-card{ position:relative; background:#fff; border:1px solid var(--line); border-radius:15px;
@@ -1053,18 +1030,16 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 .clip .cap span{ font-size:var(--fs-sm); color:var(--muted); }
 @media (max-width:760px){ .clip-duo{ grid-template-columns:1fr; } }
 
-/* Brand gallery captions reuse ind-card; small tweak for live badge */
-.live-badge{ display:inline-flex; align-items:center; gap:8px; font-size:.68rem; font-weight:700;
-  letter-spacing:.14em; text-transform:uppercase; color:var(--teal-dim); }
-.live-badge .dot{ width:8px; height:8px; border-radius:50%; background:var(--teal); animation:pulse 1.7s infinite; }
-.navy .live-badge,.dark .live-badge{ color:var(--teal); }
-
 /* Hero trust strip (AiFi-style logo row under the fold) */
-.trust-strip{ background:#fff; border-bottom:1px solid var(--line); padding-block:var(--s4); }
-.trust-strip .lab{ font-size:.66rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted-2);
-  font-weight:700; text-align:center; margin-bottom:var(--s3); }
-.trust-row{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:30px 44px; }
-.trust-row img{ height:34px; width:auto; object-fit:contain; opacity:.72;
-  filter:grayscale(1); transition:opacity .3s var(--ease), filter .3s var(--ease); }
+.trust-strip{ background:#fff; border-bottom:1px solid var(--line); padding-block:var(--s6); }
+.trust-strip .lab{ font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted-2);
+  font-weight:700; text-align:center; margin-bottom:var(--s5); }
+/* Each logo gets --h (unitless px) so every mark carries the same visual weight */
+.trust-row{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+  gap:40px 16px; max-width:1000px; margin-inline:auto; }
+/* equal-width slots keep the rows even (5 per row desktop, 3 per row phone) */
+.trust-row img{ width:180px; height:calc(var(--h, 40) * 1px); object-fit:contain; opacity:.8;
+  filter:grayscale(1) contrast(1.4); transition:opacity .3s var(--ease), filter .3s var(--ease); }
 .trust-row img:hover{ opacity:1; filter:none; }
-@media (max-width:640px){ .trust-row{ gap:20px 28px; } .trust-row img{ height:26px; } }
+@media (max-width:640px){ .trust-row{ gap:26px 12px; }
+  .trust-row img{ width:100px; height:calc(var(--h, 40) * .6px); } }

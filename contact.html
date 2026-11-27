@@ -166,7 +166,7 @@
       'Interested in: ' + val('interest') + '\n\n' +
       'The site & the brand:\n' + val('message') + '\n';
     window.location.href = 'mailto:info@smartnovo.ai'
-      + '?subject=' + encodeURIComponent('SmartNovo enquiry — ' + name)
+      + '?subject=' + encodeURIComponent('SmartNovo enquiry: ' + name)
       + '&body=' + encodeURIComponent(body);
     note.textContent = 'Opening your email app to send this to info@smartnovo.ai…';
     note.style.color = 'var(--teal-dim)';
