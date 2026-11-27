@@ -1060,8 +1060,7 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 .dp-head{ display:flex; justify-content:space-between; align-items:center; gap:12px 20px; flex-wrap:wrap;
   padding:0 8px 16px; border-bottom:1px solid rgba(255,255,255,.14); }
 .dp-head img{ height:22px; width:auto; opacity:.92; }
-.dp-head span,.dp-foot{ font-family:var(--mono); font-size:.68rem; letter-spacing:.18em; text-transform:uppercase; }
-.dp-head span{ color:var(--teal); }
+.dp-foot{ font-family:var(--mono); font-size:.68rem; letter-spacing:.18em; text-transform:uppercase; }
 
 .dp-rows{ display:grid; grid-template-columns:1fr 1fr; column-gap:56px; margin:4px 0 0; padding:0 8px; }
 .dp-row{ display:flex; align-items:baseline; gap:12px; padding:15px 0; border-bottom:1px solid rgba(255,255,255,.07); }
@@ -1071,7 +1070,7 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
   border-bottom:2px dotted rgba(255,255,255,.2); transform:translateY(-3px); }
 .dp-row dd{ order:3; margin:0; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:1.12rem;
   color:#fff; text-align:right; text-shadow:0 1px 0 rgba(0,0,0,.55); }
-.dp-foot{ display:flex; justify-content:space-between; gap:8px 20px; flex-wrap:wrap; margin-top:16px; padding:0 8px; color:#7f8b9b; }
+.dp-foot{ display:flex; justify-content:flex-end; gap:8px 20px; flex-wrap:wrap; margin-top:16px; padding:0 8px; color:#7f8b9b; }
 
 /* rows stamp in one by one when the plate scrolls into view */
 .dataplate .dp-row{ opacity:0; transform:translateY(8px) scale(1.03);
