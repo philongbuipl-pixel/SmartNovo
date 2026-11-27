@@ -1138,3 +1138,21 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
   .pi-logo{ width:38px; height:38px; border-radius:10px; }
   .press-stack{ padding-left:9px; flex-wrap:nowrap; }
   .press-stack img{ width:34px; height:34px; margin-left:-9px; border-width:2px; border-radius:9px; } }
+
+/* ---------- v18 · home page press quotes ---------- */
+.press-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:20px 40px; flex-wrap:wrap;
+  margin-bottom:var(--s5); }
+.press-quotes{ display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+.pq{ position:relative; display:flex; flex-direction:column; justify-content:space-between; gap:30px; min-height:230px;
+  padding:30px 28px 24px; border-radius:16px; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1);
+  color:var(--paper); text-decoration:none;
+  transition:transform .35s var(--ease), background .35s var(--ease), border-color .35s var(--ease); }
+.pq::before{ content:"\201C"; position:absolute; top:10px; left:22px; font-family:Georgia,'Times New Roman',serif;
+  font-size:5rem; line-height:1; color:var(--teal); opacity:.55; }
+.pq:hover,.pq:focus-visible{ transform:translateY(-6px); background:rgba(255,255,255,.07); border-color:rgba(0,212,170,.45); }
+.pq-text{ margin-top:42px; font-family:var(--display); font-weight:600; font-size:1.32rem; line-height:1.38; color:#fff; }
+.pq-src{ display:flex; align-items:center; gap:12px; font-weight:600; font-size:.95rem; color:var(--on-dark); }
+.pq-src img{ width:36px; height:36px; flex:none; border-radius:9px; background:#fff; }
+.pq-src::after{ content:"\2197"; margin-left:auto; color:var(--teal); transition:transform .3s var(--ease); }
+.pq:hover .pq-src::after,.pq:focus-visible .pq-src::after{ transform:translate(3px,-3px); }
+@media (max-width:900px){ .press-quotes{ grid-template-columns:1fr; } .pq{ min-height:0; } }
