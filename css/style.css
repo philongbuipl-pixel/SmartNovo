@@ -1189,7 +1189,7 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 /* ---------- v21 · intro film directly under the hero ---------- */
 /* black matches the film's own background (#000), so the orb floats on the page with no frame */
 .intro-film{ background:#000; color:#fff; padding-block:var(--s7); }
-.intro-film__grid{ display:grid; grid-template-columns:1fr minmax(0,520px); gap:var(--s6); align-items:center; }
+.intro-film__grid{ display:grid; grid-template-columns:minmax(240px,.7fr) minmax(0,1.5fr); gap:var(--s5); align-items:center; }
 .intro-film h2{ font-size:var(--fs-h1); color:#fff; }
 .intro-film .lead{ margin-top:var(--s3); color:var(--on-dark); max-width:34ch; }
 .intro-film__media{ position:relative; }
@@ -1207,4 +1207,4 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 .sound-toggle[aria-pressed="true"] .st-x{ display:none; }
 @media (max-width:900px){
   .intro-film__grid{ grid-template-columns:1fr; gap:var(--s4); }
-  .intro-film__media{ max-width:520px; width:100%; margin-inline:auto; } }
+  .intro-film__media{ width:100%; } }
