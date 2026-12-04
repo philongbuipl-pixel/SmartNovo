@@ -119,6 +119,31 @@
     update();
   }
 
+  /* Intro film sound toggle: sound on restarts the film and plays it once,
+     then it drops back to a silent loop; tapping again mutes it */
+  document.querySelectorAll('[data-sound-for]').forEach(function (btn) {
+    var v = document.getElementById(btn.getAttribute('data-sound-for'));
+    if (!v) return;
+    var label = btn.querySelector('span');
+    var sync = function () {
+      var on = !v.muted;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (label) label.textContent = btn.getAttribute(on ? 'data-label-off' : 'data-label-on');
+    };
+    btn.addEventListener('click', function () {
+      if (v.muted) { v.muted = false; v.loop = false; try { v.currentTime = 0; } catch (e) {} }
+      else { v.muted = true; v.loop = true; }
+      var pr = v.play(); if (pr) pr.catch(function () {});
+      sync();
+    });
+    v.addEventListener('ended', function () {
+      v.muted = true; v.loop = true;
+      var pr = v.play(); if (pr) pr.catch(function () {});
+      sync();
+    });
+    sync();
+  });
+
   /* Safety net */
   window.addEventListener('load', function () {
     setTimeout(function () {

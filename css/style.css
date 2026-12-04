@@ -1185,3 +1185,26 @@ h1,h2{ font-family:var(--display); font-weight:600; letter-spacing:-.02em; }
 .detect-card h3{ margin:5px 0 5px; }
 /* touch screens can't hover, so the grey-until-hover logos would stay faded forever: show them in colour */
 @media (hover:none){ .trust-row img{ filter:none; opacity:1; } }
+
+/* ---------- v21 · intro film directly under the hero ---------- */
+/* black matches the film's own background (#000), so the orb floats on the page with no frame */
+.intro-film{ background:#000; color:#fff; padding-block:var(--s7); }
+.intro-film__grid{ display:grid; grid-template-columns:1fr minmax(0,520px); gap:var(--s6); align-items:center; }
+.intro-film h2{ font-size:var(--fs-h1); color:#fff; }
+.intro-film .lead{ margin-top:var(--s3); color:var(--on-dark); max-width:34ch; }
+.intro-film__media{ position:relative; }
+.intro-film__media video{ display:block; width:100%; height:auto; }
+.sound-toggle{ position:absolute; right:14px; bottom:14px; display:inline-flex; align-items:center; gap:8px;
+  padding:10px 16px 10px 13px; border-radius:100px; border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.1); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+  color:#fff; font:600 .86rem/1 'Inter',system-ui,sans-serif; cursor:pointer; touch-action:manipulation;
+  transition:background .25s var(--ease), border-color .25s var(--ease), color .25s var(--ease); }
+.sound-toggle:hover{ background:rgba(255,255,255,.18); }
+.sound-toggle svg{ width:18px; height:18px; flex:none; }
+.sound-toggle .st-wave{ display:none; }
+.sound-toggle[aria-pressed="true"]{ background:var(--teal); border-color:var(--teal); color:var(--obsidian); }
+.sound-toggle[aria-pressed="true"] .st-wave{ display:inline; }
+.sound-toggle[aria-pressed="true"] .st-x{ display:none; }
+@media (max-width:900px){
+  .intro-film__grid{ grid-template-columns:1fr; gap:var(--s4); }
+  .intro-film__media{ max-width:520px; width:100%; margin-inline:auto; } }
